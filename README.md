@@ -1,0 +1,1 @@
+# Trio Mobs 3D (Forge 1.20.1)\n\nSmooth 3D meshes (not blocky). Jar is built by GitHub Actions: Actions tab -> latest run -> Artifacts -> trio-mod-jar.\n
